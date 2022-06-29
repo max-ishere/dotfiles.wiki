@@ -1,0 +1,1 @@
+Welcome to [@max-ishere](https://github.com/max-ishere)'s wiki. Before this wiki, I had an org file with instructions on how to do stuff, but I decided to try out the wiki.
